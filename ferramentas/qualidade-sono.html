@@ -22,37 +22,44 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-96.png" sizes="96x96" type="image/png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../site.css">
-  <link rel="stylesheet" href="../refino.css">
-  <link rel="stylesheet" href="../editorial.css">
-  <link rel="stylesheet" href="ferramentas.css">
-  <script src="../site.js" defer></script>
-  <script src="../refino.js" defer></script>
+  <link rel="preload" as="font" type="font/woff2" href="../fonts/Archivo-Variable.woff2" crossorigin>
+  <link rel="stylesheet" href="../gt.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="../gt.js" defer></script>
   <script src="ferramentas.js" defer></script>
 </head>
-<body data-page="ferramentas" class="tool-page">
+<body data-page="ferramentas" class="interna tool-page">
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WQ6QRQ9G" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
-<a class="skip" href="#conteudo-principal">Pular para o conteúdo</a>
-<header class="header">
-  <div class="header-inner wrap">
-    <a class="brand" href="../" aria-label="Dr. Bruno Barbosa — início"><span>Dr. Bruno Barbosa</span><small>Médico · CRM-BA 28.988</small></a>
-    <nav class="desktop-nav" aria-label="Navegação principal">
-      <a href="../acompanhamento/">O cuidado</a><a href="../ferramentas/" aria-current="page">Para você</a><a href="../sobre/">Sobre mim</a>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo solido" id="topo">
+  <div class="topo-in">
+    <a class="marca" href="../" aria-label="Dr. Bruno Barbosa, início"><span class="marca-nome">Dr. Bruno Barbosa</span><span class="marca-crm">Médico · CRM-BA 28.988</span></a>
+    <nav class="nav" aria-label="Navegação principal">
+      <a href="../acompanhamento/">O cuidado</a>
+      <a href="../ferramentas/" aria-current="page">Para você</a>
+      <a href="../sobre/">Sobre mim</a>
     </nav>
-    <div class="header-actions"><a class="button button-small" href="../#agendar">Agendar<span class="desktop-only"> consulta</span></a><button class="menu-button" id="menu-button" type="button" aria-controls="mobile-menu" aria-expanded="false" aria-label="Abrir menu" hidden><span></span><span></span></button></div>
+    <a class="btn btn-topo" href="../#agendar">Agendar<span class="so-desk">&nbsp;consulta</span></a>
+    <button class="menu-btn" type="button" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu"><span></span><span></span></button>
   </div>
 </header>
-<nav class="mobile-menu" id="mobile-menu" aria-label="Navegação móvel" hidden>
-  <a href="../">Início</a><a href="../acompanhamento/">O cuidado</a><a href="../ferramentas/" aria-current="page">Ferramentas para você</a><a href="../sobre/">Sobre mim</a><a href="../#agendar">Agendar consulta</a>
+<nav class="menu" id="menu" aria-label="Menu" hidden>
+  <ol>
+    <li><a href="../"><span>00</span>Início</a></li>
+    <li><a href="../acompanhamento/"><span>01</span>O cuidado</a></li>
+    <li><a href="../ferramentas/" aria-current="page"><span>02</span>Para você</a></li>
+    <li><a href="../sobre/"><span>03</span>Sobre mim</a></li>
+    <li><a href="../#agendar"><span>04</span>Agendar consulta</a></li>
+  </ol>
   <p>Salvador · São Paulo</p>
 </nav>
-<main id="conteudo-principal" tabindex="-1">
+<main id="conteudo" tabindex="-1">
   <section class="tool-intro wrap" aria-labelledby="tool-title">
-    <nav class="crumbs" aria-label="Você está em"><a href="../">Início</a><span aria-hidden="true">/</span><a href="./">Para você</a><span aria-hidden="true">/</span><span>Teste de qualidade do sono</span></nav>
-    <p class="eyebrow">Para você <span>(Sono)</span></p>
-    <h1 id="tool-title">Como está a <em>qualidade do seu sono?</em></h1>
+    <nav class="crumbs" aria-label="Você está em"><a href="../">Início</a><span aria-hidden="true">/</span><a href="./">Para você</a><span aria-hidden="true">/</span><span aria-current="page">Teste de qualidade do sono</span></nav>
+    <p class="rotulo">Para você · Sono</p>
+    <h1 id="tool-title">Como está a <span class="traco-sob">qualidade do seu sono?</span></h1>
     <p class="tool-lead">Seis perguntas rápidas, uma de cada vez, pensando nas últimas semanas.</p>
     <p class="tool-chips"><span>2 min</span><span>Sem cadastro</span><span>Fica no seu aparelho</span></p>
   </section>
@@ -83,11 +90,31 @@
     <p class="tool-disclaimer">Ferramenta educativa. Não faz diagnóstico, não prescreve e não substitui consulta médica individualizada.</p>
   </section>
 
-  <nav class="tool-others wrap" aria-label="Outras ferramentas"><p class="eyebrow">Outras ferramentas</p><div class="chip-links"><a href="percentual-gordura.html">Calculadora de percentual de gordura</a><a href="gasto-energetico.html">Calculadora de gasto energético</a><a href="proteina.html">Calculadora de proteína</a><a href="saude-cardiometabolica.html">Avaliação de saúde cardiometabólica</a><a href="capacidade-funcional.html">Teste de capacidade funcional</a><a href="./#avaliacoes">Mapa de Capacidade</a></div></nav>
+  <nav class="tool-others wrap" aria-label="Outras ferramentas"><p class="rotulo">Outras ferramentas</p><div class="chip-links"><a href="percentual-gordura.html">Calculadora de percentual de gordura</a><a href="gasto-energetico.html">Calculadora de gasto energético</a><a href="proteina.html">Calculadora de proteína</a><a href="saude-cardiometabolica.html">Avaliação de saúde cardiometabólica</a><a href="capacidade-funcional.html">Teste de capacidade funcional</a><a href="./#avaliacoes">Mapa de Capacidade</a></div></nav>
 
-  <section class="tool-cta"><div class="wrap"><h2>Quer entender o que isso significa <em>para você?</em></h2><a class="button button-light" href="../#agendar">Conversar sobre meu sono <span aria-hidden="true">↗</span></a></div></section>
+  <section class="tool-cta escuro"><div class="wrap"><h2>Quer entender o que isso significa para você?</h2><a class="btn btn-tang" href="../#agendar">Conversar sobre meu sono <span aria-hidden="true">↗</span></a></div></section>
 </main>
-<footer class="footer"><div class="wrap"><div class="footer-grid"><div class="lockup-block"><a class="lockup" href="../" aria-label="Dr. Bruno Barbosa — voltar ao início"><span class="lockup-name">Dr. Bruno<br>Barbosa</span><span class="lockup-rule" aria-hidden="true"></span><span class="lockup-areas">Nutrologia<br>Longevidade<br>Saúde integrativa</span></a><p>Médico com atuação em Nutrologia<br>CRM-BA 28.988<br>RQE 22.160 — Medicina do Trabalho</p></div><nav aria-label="Links do rodapé"><a href="../acompanhamento/">O cuidado</a><a href="../ferramentas/">Ferramentas</a><a href="../sobre/">Sobre mim</a><a href="../#agendar">Agendamento</a></nav><nav aria-label="Redes e informações"><a href="https://www.instagram.com/dr.brunobarbosa/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="../privacidade.html">Privacidade</a><a href="../privacidade.html#termos">Termos de uso</a><a href="../">Voltar ao início ↑</a></nav></div><div class="footer-bottom"><p>Conteúdo educativo. As informações não substituem consulta médica individualizada.</p><p>© <span id="year">2026</span> Dr. Bruno Barbosa</p></div></div></footer>
+<footer class="rodape escuro">
+  <div class="wrap">
+    <div class="rodape-grid">
+      <div>
+        <span class="assinatura-nome">Dr. Bruno Barbosa</span>
+        <p class="assinatura">Dr. Bruno Barbosa · Médico · CRM-BA 28.988<br>RQE 22.160 · Medicina do Trabalho</p>
+      </div>
+      <nav aria-label="Links do rodapé">
+        <a href="../acompanhamento/">O cuidado</a><a href="../ferramentas/">Ferramentas</a><a href="../sobre/">Sobre mim</a><a href="../#agendar">Agendamento</a>
+      </nav>
+      <nav aria-label="Redes e informações">
+        <a href="https://www.instagram.com/dr.brunobarbosa/" target="_blank" rel="noopener noreferrer">Instagram @dr.brunobarbosa ↗</a><a href="../privacidade.html">Privacidade</a><a href="../privacidade.html#termos">Termos de uso</a><a href="../">Voltar ao início ↑</a>
+      </nav>
+    </div>
+    <p class="rodape-marca" aria-hidden="true">Dr. Bruno Barbosa</p>
+    <div class="rodape-base">
+      <p>Conteúdo educativo. As informações não substituem consulta médica individualizada.</p>
+      <p>© <span id="ano">2026</span> Dr. Bruno Barbosa · Salvador · São Paulo</p>
+    </div>
+  </div>
+</footer>
 <button class="result-peek" type="button" hidden><span class="peek-text"></span><span aria-hidden="true">Ver resultado ↓</span></button>
 </body>
 </html>
